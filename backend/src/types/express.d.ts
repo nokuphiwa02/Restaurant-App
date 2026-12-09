@@ -1,10 +1,11 @@
-import  {OAuthUser } from '../Types/oAutho.types';
-
+import { AuthUser } from "./auth.types";
 
 declare global {
-    namespace Express {
-        export interface Request {
-            user? : AuthUser ;
-        }
+  namespace Express {
+    interface Request {
+      user?: AuthUser;
     }
+  }
 }
+
+export {};

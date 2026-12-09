@@ -6,7 +6,7 @@ export interface AuthUser {
     surname: string;
     email: string;
     password: string;
-    contact: number;
+    contact_number: number;
     address: string;
     role: User;
     created_at: Date;
