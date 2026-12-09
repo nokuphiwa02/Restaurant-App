@@ -4,6 +4,10 @@ import cors from 'cors';
 import path from 'path'; 
 import { testDbConnection } from './config/database';
 import  authRoutes  from './routes/authRoutes';
+import categoryRoutes from './routes/categoryRoutes';
+import foodItemRoutes from './routes/foodItemRoutes';
+import orderRoutes from './routes/orderRoutes';
+import paymentRoutes from './routes/paymentRoutes';
 
 dotenv.config();
 
@@ -25,10 +29,14 @@ app.use(cors());
     console.error("Unable to connect to the database:", error);
   }
   app.use('/auth', authRoutes);
+  app.use('/api', categoryRoutes);
+  app.use('/api', foodItemRoutes);
+  app.use('/api', orderRoutes);
+  app.use('/api', paymentRoutes);
 
 
 app.listen(PORT, () => {
-  console.log(`http://localhost:${PORT}`);
+console.log(`http://localhost:${PORT}`);
 });
 }
 
