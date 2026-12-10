@@ -9,7 +9,6 @@ import foodItemRoutes from './routes/foodItemRoutes';
 import orderRoutes from './routes/orderRoutes';
 import paymentRoutes from './routes/paymentRoutes';
 import orderItemRoutes from './routes/orderItemRoutes';
-import restaurantRoutes from './routes/restaurantRoutes';
 import reviewRoutes from './routes/reviewRoutes';
 
 dotenv.config();
@@ -37,10 +36,9 @@ app.use(cors());
   app.use('/api', orderRoutes);
   app.use('/api', paymentRoutes);
   app.use('/api', orderItemRoutes);
-  app.use('/api', restaurantRoutes);
   app.use('/api', reviewRoutes);
 
-  
+
 app.listen(PORT, () => {
 console.log(`http://localhost:${PORT}`);
 });
