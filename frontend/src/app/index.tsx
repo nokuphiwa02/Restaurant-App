@@ -1,14 +1,11 @@
 import { Text, View, StyleSheet } from "react-native";
 import Landing from "../pages/Landing";
-import Register from "../pages/Register";
-import Login from "../pages/Login";
+import Home from "../pages/Home";
 
 export default function Index() {
   return (
     <View style={styles.container}>
-      <Landing />
-      <Register />
-      <Login />
+     <Landing/>
     </View>
   );
 }
